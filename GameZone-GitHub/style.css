@@ -1,0 +1,194 @@
+/* Stil general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Bara de navigare */
+.navbar {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+/* Continut principal */
+.container {
+    max-width: 1150px;
+}
+
+/* Sectiunea de bun venit */
+main .bg-light {
+    background-color: #ffffff !important;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Titluri */
+h1 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Butoane */
+.btn {
+    border-radius: 8px;
+    padding: 10px 22px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+    margin-top: 60px;
+    font-size: 14px;
+}
+
+/* Aspect general */
+body.pagina-principala {
+    background-color: #111827;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Sectiunea principala */
+.hero-section {
+    background: linear-gradient(135deg, #1e3a8a, #6d28d9);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.dashboard-card {
+    background-color: #1f2937;
+    color: #ffffff;
+    border: 1px solid #374151;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.2);
+}
+
+.dashboard-card p {
+    color: #d1d5db !important;
+}
+
+.btn-primary {
+    background-color: #6366f1;
+    border-color: #6366f1;
+}
+
+.btn-primary:hover {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+}
+
+body.pagina-jocuri {
+    background-color: #111827;
+    min-height: 100vh;
+}
+
+.filtru-card {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 14px;
+}
+
+.tabel-card {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.tabel-card thead th {
+    background: linear-gradient(135deg, #3730a3, #6d28d9);
+    color: white;
+    padding: 15px;
+    white-space: nowrap;
+}
+
+.tabel-card tbody td {
+    padding: 13px;
+    color: #e5e7eb;
+}
+
+.tabel-card tbody tr:hover td {
+    background-color: #374151;
+}
+
+.pagina-jocuri .btn-primary {
+    background-color: #6366f1;
+    border-color: #6366f1;
+}
+
+.pagina-jocuri .btn-primary:hover {
+    background-color: #4f46e5;
+}
+
+.pagina-jocuri .form-control,
+.pagina-jocuri .form-select {
+    background-color: #111827;
+    color: white;
+    border: 1px solid #4b5563;
+}
+
+.pagina-jocuri .form-control::placeholder {
+    color: #9ca3af;
+}
+
+.pagina-jocuri .form-select option {
+    background-color: #1f2937;
+    color: white;
+}
+
+body.pagina-formular {
+    background-color: #111827;
+    min-height: 100vh;
+}
+
+.formular-card {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.formular-header {
+    background: linear-gradient(135deg, #3730a3, #6d28d9);
+}
+
+.pagina-formular .form-control,
+.pagina-formular .form-select {
+    background-color: #111827;
+    color: white;
+    border: 1px solid #4b5563;
+    padding: 11px;
+}
+
+.pagina-formular .form-control::placeholder {
+    color: #9ca3af;
+}
+
+.pagina-formular .form-control:focus,
+.pagina-formular .form-select:focus {
+    background-color: #111827;
+    color: white;
+    border-color: #818cf8;
+    box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.2);
+}
+
+.pagina-formular .form-select option {
+    background-color: #1f2937;
+    color: white;
+}
